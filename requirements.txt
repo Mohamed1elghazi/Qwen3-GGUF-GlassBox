@@ -1,0 +1,7 @@
+numpy
+gguf>=0.10
+regex
+matplotlib
+pandas
+streamlit>=1.37
+llama-cpp-python
